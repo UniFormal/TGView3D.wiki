@@ -1,0 +1,5 @@
+Welcome to the TGView3D wiki! 
+We cover the main things you need to know to use TGView3D here:
+- Using TGView3D
+- The TGView3D graph format
+
