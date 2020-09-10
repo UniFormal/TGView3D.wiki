@@ -14,6 +14,7 @@ Such a file consists of an node array and an edge array.
             "color": "#0000ff",
             "label": "facts-rules"
         }
+     ],
      "edges": [
         {
             "id": "MiKoMH/AI/source/prolog/en/facts-rules.tex??MiKoMH/AI/source/prolog/en/logic-programming-intro.tex",
@@ -21,8 +22,8 @@ Such a file consists of an node array and an edge array.
             "to": "MiKoMH/AI/source/prolog/en/facts-rules.tex",
             "from": "MiKoMH/AI/source/prolog/en/logic-programming-intro.tex",
             "label": ""
-        },
-         
+        }
+     ]
 }
 ```
 
